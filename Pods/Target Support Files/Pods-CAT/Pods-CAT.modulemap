@@ -1,0 +1,6 @@
+framework module Pods_CAT {
+  umbrella header "Pods-CAT-umbrella.h"
+
+  export *
+  module * { export * }
+}
